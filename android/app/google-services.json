@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "585762437257",
+    "project_id": "transporter-app-59aac",
+    "storage_bucket": "transporter-app-59aac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585762437257:android:021128a150e50a91e06e58",
+        "android_client_info": {
+          "package_name": "transport.app.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "585762437257-js77doj1q180ct87tpbl1ikgl7l9b5p7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "transport.app.com",
+            "certificate_hash": "950c915c5c05b0914556368b7f216983556d61ef"
+          }
+        },
+        {
+          "client_id": "585762437257-nafkjg89vksnjhd57muas7tclt65f0mn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACJO6YnU2bnE7Pj-XpNwW6gVC57rbZb7Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "585762437257-nafkjg89vksnjhd57muas7tclt65f0mn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "585762437257-hl2ak78pecg7jk7batcg6e3nb9ish9k9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "transport.app.com"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
